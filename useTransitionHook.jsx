@@ -1,6 +1,20 @@
 
 // useTransition() is a React Hook that allows you to mark certain state updates as non-urgent, so React can prioritize more important updates.
 
+/*
+
+Real-world example
+
+Imagine you're building a dashboard with two tabs:
+
+Overview: Displays basic information.
+Reports: Displays a large amount of data.
+
+When users switch tabs, rendering the Reports page might take longer.
+
+We can use useTransition() to keep the interface responsive during the update.
+
+*/
 
 // EG 1 
 import React, { useState, useTransition } from "react";
