@@ -1,6 +1,20 @@
 // useDeferredValue() is a React Hook that allows you to delay updating a less important part of the UI so more urgent updates can happen first.
 
+/* 
+Imagine you're creating a search feature.
 
+You have:
+
+A search input.
+A list containing thousands of employees.
+
+Whenever the user types, the list needs to update.
+
+If rendering the list is expensive, typing may become less responsive.
+
+useDeferredValue() helps prioritize typing over updating the results.
+
+*/
 import React, {
   useState,
   useDeferredValue,
